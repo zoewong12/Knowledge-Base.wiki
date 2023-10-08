@@ -12,6 +12,7 @@ $L$ is said to be the limit of $f(x)$ as $x$ approaches $c$, written as:
 
 ![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Definition%20of%20Limit.png)
 
+## Continuity
 ### Intermediate Value Theorem (IVT)
 If $f$ is continuous on the __closed interval__ $[a,b]$ and $k$ is any number __between $f(a)$ and $f(b)$__, that is
 
@@ -22,8 +23,6 @@ then
 &emsp;&emsp;&emsp;&emsp; $\exists \ c\in(a,b) \ \ \ \ \ni \ \ \ \ f(c)=k$
 
 > Suppose that a girl was 5 feet tall on her 13th birthday and 5'7" tall on her 14th birthday. IVT guarantees there __exists a time__ such that her height was __exactly 5'3"__ because human growth is __continuous__ and not abruptly change from one value to another.
-
-
 
 ### References
 * [Tamalpais Union - Honors Precalculus - Section 14.3 - One-Sided Limits & Continuity](https://www.tamdistrict.org/cms/lib/CA01000875/Centricity/Domain/348/HPC%20Ch%2014%20Sec%203%20NOTE%20TEMPLATE%20one%20sided%20limits%20and%20continuity.pdf)
