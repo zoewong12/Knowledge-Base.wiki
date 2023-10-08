@@ -14,7 +14,7 @@ $L$ is said to be the limit of $f(x)$ as $x$ approaches $c$, written as:
 
 ## Continuity
 ### Intermediate Value Theorem (IVT)
-If $f$ is continuous on the __closed interval__ $[a,b]$ and $k$ is any number __between $f(a)$ and $f(b)$__, that is
+If $f$ is __continuous__ on the __closed interval__ $[a,b]$ and $k$ is any number __between $f(a)$ and $f(b)$__, that is
 
 &emsp;&emsp;&emsp;&emsp; $\min(f(a),f(b)) < k < \max(f(a),f(b))$
 
