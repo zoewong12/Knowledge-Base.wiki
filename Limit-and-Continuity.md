@@ -12,7 +12,28 @@ $L$ is said to be the limit of $f(x)$ as $x$ approaches $c$, written as:
 
 ![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Definition%20of%20Limit.png)
 
+### Squeeze Theorem
+Let  
+&emsp;&emsp;&emsp;&emsp; $I$ be an open interval containing the point $c$, and 
+
+&emsp;&emsp;&emsp;&emsp; $f$, $g$, and $h$ be functions defined on $I$, except possibly at $c$ itself.
+
+If &nbsp;&nbsp; $\forall x \in I, x\neq c$,
+
+&emsp;&emsp;&emsp;&emsp; $g(x)\le f(x)\le h(x)$, &nbsp;&nbsp;&nbsp;&nbsp; and
+
+&emsp;&emsp;&emsp;&emsp; $\lim\limits_{x\to c}g(x)=L=\lim\limits_{x\to c}h(x)$
+
+Then  
+&emsp;&emsp;&emsp;&emsp; $\lim\limits_{x\to c}f(x)=L$
+
+
 ## Continuity
+### Definition of Continuity
+A function $f(x)$ is said to be __continuous__ at some point $c$ of its __domain__ if
+
+&emsp;&emsp;&emsp;&emsp; $\lim\limits_{x\to c}f(x)=f(c)$
+
 ### Intermediate Value Theorem (IVT)
 If $f$ is __continuous__ on the __closed interval__ $[a,b]$ and $k$ is any number __between $f(a)$ and $f(b)$__, that is
 
@@ -23,6 +44,19 @@ then
 &emsp;&emsp;&emsp;&emsp; $\exists \ c\in(a,b) \ \ \ \ \ni \ \ \ \ f(c)=k$
 
 > Suppose that a girl was 5 feet tall on her 13th birthday and 5'7" tall on her 14th birthday. IVT guarantees there __exists a time__ such that her height was __exactly 5'3"__ because human growth is __continuous__ and not abruptly change from one value to another.
+
+|Question Sample||
+|:---|:---|
+|Explain why the function $f(x)=\dfrac{1}{16}x^4-x^3+3$ has a zero in the interval [1,2].|Zero $\rightarrow f(c)=0$|
+|For the function $g(x)=x^3-x^2+x$, show that there is a $c$ on the interval [2,3] such that $g(c)=10$.||
+
+__Response Framework__
+> Since $g(x)$ is continuous on [2,3],  
+> &nbsp;&nbsp;&nbsp;&nbsp; $g(2)=6$, and  
+> &nbsp;&nbsp;&nbsp;&nbsp; $g(3)=21$,  
+> By IVT,  
+> &nbsp;&nbsp;&nbsp;&nbsp; there must be some value $x=c$ on (2,3)  
+> &nbsp;&nbsp;&nbsp;&nbsp; such that $g(c)=10$.     
 
 ### References
 * [Tamalpais Union - Honors Precalculus - Section 14.3 - One-Sided Limits & Continuity](https://www.tamdistrict.org/cms/lib/CA01000875/Centricity/Domain/348/HPC%20Ch%2014%20Sec%203%20NOTE%20TEMPLATE%20one%20sided%20limits%20and%20continuity.pdf)
