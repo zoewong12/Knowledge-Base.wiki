@@ -34,6 +34,11 @@ A function $f(x)$ is said to be __continuous__ at some point $c$ of its __domain
 
 &emsp;&emsp;&emsp;&emsp; $\lim\limits_{x\to c}f(x)=f(c)$
 
+### Types of Discontinuity
+||Type|Limit|Function Value|Remark|
+|---|:---|---|:---|
+|||||
+
 ### Intermediate Value Theorem (IVT)
 If $f$ is __continuous__ on the __closed interval__ $[a,b]$ and $k$ is any number __between $f(a)$ and $f(b)$__, that is
 
