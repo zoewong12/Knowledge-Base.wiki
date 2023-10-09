@@ -35,9 +35,15 @@ A function $f(x)$ is said to be __continuous__ at some point $c$ of its __domain
 &emsp;&emsp;&emsp;&emsp; $\lim\limits_{x\to c}f(x)=f(c)$
 
 ### Types of Discontinuity
-||Type|Limit|Function Value|Remark|
-|---|:---|---|:---|
-|||||
+
+||Type|Limit|Characteristics|Function Value|Example|
+|---|:---|:---|---|:---|:---|
+|![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Hole%20Discontinuity.gif)|__Hole__|Removable|Exists|Defined or Undef.|$g(x)=\dfrac{x^2-1}{x-1}$|
+|![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Jump%20Discontinuity.gif)|__Jump__|Step|DNE|Defined or Undef.|$f(x)=\left\lfloor x-1\right\rfloor$<br/>$g(x)=x+2 (\forall x\le-1) \text{   or   } x^2-1 (\forall x\gt -1)$|
+|![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Converging%20Infinite%20Discontinuity.gif)|__Same Dir Infinite__|Vertical Asymptote|Exists|Undef.|$f(x)=\dfrac{1}{(x-1)^2}$|
+|![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Diverging%20Infinite%20Discontinuity.gif)|__Opposite Dir Infinite__|Vertical Asymptote|DNE|Undef.|$f(x)=\dfrac{1}{x-1}$|
+|![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Essential%20Discontinuity.gif)|__Essential__|Oscillating|DNE|Undef.|$g(x)=\sin\(\dfrac{1}{x}\)$|
+|![](https://github.com/zoewong12/Physical-Sciences/blob/main/resources/Pathological%20Discontinuity.gif)|__Pathological__<sup>[3](#a3)</sup>||DNE|Undef.|$g(x)=x (x \text{ is rational}) \text{   or   } 2 (\text{else})$|
 
 ### Intermediate Value Theorem (IVT)
 If $f$ is __continuous__ on the __closed interval__ $[a,b]$ and $k$ is any number __between $f(a)$ and $f(b)$__, that is
@@ -68,3 +74,4 @@ __Response Framework__
 
 <sup><b><a name="a1">1</a></b></sup> [Paul's Online Notes - Section 2.2 - The Limit](https://tutorial.math.lamar.edu/Classes/CalcI/TheLimit.aspx)<br/>
 <sup><b><a name="a2">2</a></b></sup> [Paul L. Bailey - Calculus AB Definitions](https://plbailey79.github.io/portal/harc/z17/TCalABx05_Definitions.pdf)<br/>
+<sup><b><a name="a3">3</a></b></sup> [Milefoot - Continuity and Discontinuity](http://www.milefoot.com/math/calculus/limits/Continuity06.htm)<br/>
